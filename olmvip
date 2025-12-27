@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⭐ Key Premium - OLM Hack</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            max-width: 900px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            color: #fdcb6e;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(253, 203, 110, 0.5);
+        }
+        
+        .subtitle {
+            color: #81ecec;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .pricing-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            border-color: #00cec9;
+            box-shadow: 0 15px 30px rgba(0, 206, 201, 0.3);
+        }
+        
+        .pricing-card.popular {
+            background: linear-gradient(135deg, rgba(255, 204, 0, 0.1) 0%, rgba(255, 143, 0, 0.1) 100%);
+            border-color: #ffcc00;
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #ffcc00;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .card-title {
+            color: #dfe6e9;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .card-price {
+            color: #00b894;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .card-price span {
+            font-size: 1rem;
+            color: #b2bec3;
+        }
+        
+        .card-features {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+        
+        .card-features li {
+            color: #b2bec3;
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .card-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00cec9;
+            font-weight: bold;
+        }
+        
+        .btn-buy {
+            background: linear-gradient(135deg, #00cec9 0%, #0984e3 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+        }
+        
+        .btn-buy:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 206, 201, 0.4);
+        }
+        
+        .key-section {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 40px;
+            display: none;
+        }
+        
+        .key-display {
+            font-family: 'Courier New', monospace;
+            font-size: 1.5rem;
+            color: #00ff9d;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            word-break: break-all;
+            text-align: center;
+            border: 1px solid #00ff9d;
+        }
+        
+        .contact-section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        
+        .contact-methods {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .contact-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 15px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .contact-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+            border-color: #00cec9;
+        }
+        
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .payment-method {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .payment-method .number {
+            color: #00ff9d;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-methods {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⭐ KEY PREMIUM</h1>
+            <p class="subtitle">Nâng cấp trải nghiệm với key cao cấp không giới hạn</p>
+        </div>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3 class="card-title">🎯 1 NGÀY</h3>
+                <div class="card-price">10.000<span> VND</span></div>
+                <ul class="card-features">
+                    <li>Full tính năng Premium</li>
+                    <li>Không quảng cáo</li>
+                    <li>Hỗ trợ 24/7</li>
+                    <li>Key tự động cấp</li>
+                </ul>
+                <button class="btn-buy" onclick="showPurchaseModal('1D')">MUA NGAY</button>
+            </div>
+            
+            <div class="pricing-card popular">
+                <div class="popular-badge">PHỔ BIẾN</div>
+                <h3 class="card-title">🚀 1 THÁNG</h3>
+                <div class="card-price">150.000<span> VND</span></div>
+                <ul class="card-features">
+                    <li>Tất cả tính năng 1 ngày</li>
+                    <li>Ưu tiên hỗ trợ</li>
+                    <li>Cập nhật miễn phí</li>
+                    <li>Backup key dự phòng</li>
+                </ul>
+                <button class="btn-buy" onclick="showPurchaseModal('1M')">MUA NGAY</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3 class="card-title">👑 VĨNH VIỄN</h3>
+                <div class="card-price">1.000.000<span> VND</span></div>
+                <ul class="card-features">
+                    <li>Dùng trọn đời</li>
+                    <li>Hỗ trợ VIP 24/7</li>
+                    <li>Tính năng độc quyền</li>
+                    <li>Quà tặng đặc biệt</li>
+                </ul>
+                <button class="btn-buy" onclick="showPurchaseModal('LIFE')">MUA NGAY</button>
+            </div>
+        </div>
+        
+        <div class="contact-section">
+            <h3 style="color: #81ecec; text-align: center; margin-bottom: 20px;">📞 LIÊN HỆ MUA KEY</h3>
+            <p style="color: #b2bec3; text-align: center; margin-bottom: 20px;">Chọn gói phù hợp và liên hệ ngay với chúng tôi!</p>
+            
+            <div class="contact-methods">
+                <a href="https://www.facebook.com/nguyen.hoang.anh.843927" class="contact-btn" target="_blank">
+                    <span style="font-size: 1.5rem;">📱</span> Facebook Messenger
+                </a>
+                <a href="https://zalo.me/0982015596" class="contact-btn" target="_blank">
+                    <span style="font-size: 1.5rem;">💬</span> Zalo: 0982015596
+                </a>
+                <a href="https://t.me/darknessgod" class="contact-btn" target="_blank">
+                    <span style="font-size: 1.5rem;">✈️</span> Telegram
+                </a>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <h4 style="color: #fdcb6e; text-align: center; margin-bottom: 15px;">💳 THANH TOÁN QUA</h4>
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <div>💰 Momo</div>
+                        <div class="number">0982015596</div>
+                    </div>
+                    <div class="payment-method">
+                        <div>🏦 Zalopay</div>
+                        <div class="number">0982015596</div>
+                    </div>
+                    <div class="payment-method">
+                        <div>💳 Ngân hàng</div>
+                        <div class="number">MB: 0982015596</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="keySection" class="key-section">
+            <h3 style="color: #00ff9d; text-align: center; margin-bottom: 20px;">🔑 KEY CỦA BẠN</h3>
+            <div id="keyDisplay" class="key-display">Đang tạo key...</div>
+            <button class="btn-buy" onclick="copyKey()" style="background: linear-gradient(135deg, #ff9a00 0%, #ff6a00 100%);">
+                📋 COPY KEY
+            </button>
+            <p style="color: #b2bec3; text-align: center; margin-top: 20px; font-size: 0.9rem;">
+                ⚠️ Lưu ý: Key chỉ hiển thị một lần. Vui lòng lưu lại!
+            </p>
+        </div>
+    </div>
+    
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">×</span>
+            <h3 style="color: #fdcb6e; margin-bottom: 20px;">🛒 XÁC NHẬN MUA KEY</h3>
+            <p style="color: #b2bec3; margin-bottom: 30px;">Vui lòng chọn phương thức thanh toán và liên hệ với chúng tôi để nhận key.</p>
+            
+            <div id="selectedPlan" style="background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; margin-bottom: 20px;">
+                <!-- Plan info will be inserted here -->
+            </div>
+            
+            <div class="contact-methods" style="justify-content: center; margin: 30px 0;">
+                <a href="https://www.facebook.com/nguyen.hoang.anh.843927" class="contact-btn" target="_blank" style="background: linear-gradient(135deg, #4267B2 0%, #29487d 100%);">
+                    💬 Facebook
+                </a>
+                <a href="https://zalo.me/0982015596" class="contact-btn" target="_blank" style="background: linear-gradient(135deg, #0068FF 0%, #0051cc 100%);">
+                    📞 Zalo
+                </a>
+            </div>
+            
+            <button class="btn-buy" onclick="generateKey()" style="margin-top: 20px;">
+                🔐 ĐÃ THANH TOÁN - LẤY KEY
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const SECRET_KEY = 'DARKNESSGOD-OLM-2024-SECRET';
+        const PLAN_INFO = {
+            '1D': { name: '1 NGÀY', price: '10.000 VND', duration: 24 * 60 * 60 * 1000 },
+            '1W': { name: '1 TUẦN', price: '50.000 VND', duration: 7 * 24 * 60 * 60 * 1000 },
+            '1M': { name: '1 THÁNG', price: '150.000 VND', duration: 30 * 24 * 60 * 60 * 1000 },
+            '3M': { name: '3 THÁNG', price: '400.000 VND', duration: 90 * 24 * 60 * 60 * 1000 },
+            'LIFE': { name: 'VĨNH VIỄN', price: '1.000.000 VND', duration: 100 * 365 * 24 * 60 * 60 * 1000 }
+        };
+        
+        let selectedPlan = '';
+        let generatedKey = '';
+        
+        // Show purchase modal
+        function showPurchaseModal(plan) {
+            selectedPlan = plan;
+            const planInfo = PLAN_INFO[plan];
+            
+            document.getElementById('selectedPlan').innerHTML = `
+                <div style="color: #00ff9d; font-size: 1.2rem; font-weight: bold;">${planInfo.name}</div>
+                <div style="color: #fdcb6e; font-size: 1.5rem; margin: 10px 0;">${planInfo.price}</div>
+                <div style="color: #b2bec3;">Thời hạn: ${planInfo.name.toLowerCase()}</div>
+            `;
+            
+            document.getElementById('purchaseModal').style.display = 'flex';
+        }
+        
+        // Close modal
+        function closeModal() {
+            document.getElementById('purchaseModal').style.display = 'none';
+        }
+        
+        // Generate checksum
+        function generateChecksum(keyType, timestamp, random) {
+            const str = SECRET_KEY + keyType + timestamp + random;
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = ((hash << 5) - hash) + str.charCodeAt(i);
+                hash = hash & hash;
+            }
+            return Math.abs(hash).toString(16).substring(0, 8).toUpperCase();
+        }
+        
+        // Generate key
+        function generateKey() {
+            if (!selectedPlan) return;
+            
+            const timestamp = Date.now();
+            const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+            let random = '';
+            
+            for (let i = 0; i < 8; i++) {
+                random += chars[Math.floor(Math.random() * chars.length)];
+            }
+            
+            const checksum = generateChecksum(selectedPlan, timestamp, random);
+            generatedKey = `OLM-${selectedPlan}-${timestamp}-${random}-${checksum}`;
+            
+            // Show key section
+            document.getElementById('keyDisplay').textContent = generatedKey;
+            document.getElementById('keySection').style.display = 'block';
+            document.getElementById('purchaseModal').style.display = 'none';
+            
+            // Save to localStorage (demo)
+            const keyData = {
+                key: generatedKey,
+                type: selectedPlan,
+                expire: timestamp + PLAN_INFO[selectedPlan].duration,
+                createdAt: timestamp,
+                price: PLAN_INFO[selectedPlan].price
+            };
+            localStorage.setItem('olm_premium_key', JSON.stringify(keyData));
+            
+            // Scroll to key section
+            document.getElementById('keySection').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Copy key to clipboard
+        function copyKey() {
+            if (!generatedKey) return;
+            
+            navigator.clipboard.writeText(generatedKey).then(() => {
+                alert('✅ Đã copy key vào clipboard!');
+            }).catch(err => {
+                console.error('Lỗi copy:', err);
+                alert('❌ Lỗi khi copy key!');
+            });
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('purchaseModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        };
+        
+        // Check for existing key
+        window.onload = function() {
+            const savedKey = localStorage.getItem('olm_premium_key');
+            if (savedKey) {
+                const keyData = JSON.parse(savedKey);
+                if (keyData.expire > Date.now()) {
+                    generatedKey = keyData.key;
+                    selectedPlan = keyData.type;
+                    document.getElementById('keyDisplay').textContent = generatedKey;
+                    document.getElementById('keySection').style.display = 'block';
+                }
+            }
+        };
+    </script>
+</body>
+</html>
